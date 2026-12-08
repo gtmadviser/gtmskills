@@ -124,5 +124,73 @@
         "description": "Use Revenue Scout when the user asks to read their saved social media leads, inspect source evidence, review Finder searches, prepare replies, update their lead pipeline, work with individually approved outreach, or review and launch a prepared campaign."
       }
     ]
+  },
+  {
+    "owner": "akii-technologies-ltd",
+    "repo": "akii-seo-ai-search-optimizer",
+    "stars": 80,
+    "submittedAt": "2026-12-08T16:43:04.124Z",
+    "skills": [
+      {
+        "path": "skills/ai-visibility/SKILL.md",
+        "name": "ai-visibility",
+        "description": "Fast-path AI visibility analysis using public web signals, with a per-engine proxy map for ChatGPT, Claude, Gemini, Perplexity, Copilot, and Google AI Overviews. Runs in your Claude Code session without an Akii-hosted score or scoring API. Use when the user asks for \"AI visibilit"
+      },
+      {
+        "path": "skills/broken-links/SKILL.md",
+        "name": "broken-links",
+        "description": "Find and fix broken links — three modes with different scale ceilings. `local` audits any local repo (HTML/MD/MDX, no size limit) via Glob/Grep + per-link verification. `page` checks one live URL deeply (~30-100 outbound links per run). `site` requires the Ahrefs site-audit MCP f"
+      },
+      {
+        "path": "skills/competitor-intel/SKILL.md",
+        "name": "competitor-intel",
+        "description": ">-"
+      },
+      {
+        "path": "skills/content-brief/SKILL.md",
+        "name": "content-brief",
+        "description": "Generate a detailed content brief for a specific article or page. Use when the user asks to \"create a content brief\", \"write a brief\", \"article outline\", \"blog brief\", \"writing brief\", \"content outline\", \"SEO brief\", \"AEO brief\", \"GEO brief\", or wants a structured plan before wri"
+      },
+      {
+        "path": "skills/content-strategy/SKILL.md",
+        "name": "content-strategy",
+        "description": "Fast-path content strategy — produce a pillar + cluster topology, 90-day publishing queue, and quick-win refresh list in a single turn. This is the default for any content-planning question. Use when the user asks to \"plan content\", \"content strategy\", \"content calendar\", \"what s"
+      },
+      {
+        "path": "skills/content-translation/SKILL.md",
+        "name": "content-translation",
+        "description": "Translate and localize content for international SEO. Use when the user asks to \"translate content\", \"localize my site\", \"multilingual SEO\", \"translate to <language>\", \"international SEO\", \"hreflang\", \"multi-language website\", \"global content strategy\", or wants to expand to new "
+      },
+      {
+        "path": "skills/internal-linking/SKILL.md",
+        "name": "internal-linking",
+        "description": "Analyze and improve internal linking strategy. Use when the user asks about \"internal links\", \"link structure\", \"site architecture\", \"link strategy\", \"orphan pages\", \"link equity\", \"page authority distribution\", \"anchor text\", \"topical clusters\", \"siloing\", or wants to improve ho"
+      },
+      {
+        "path": "skills/keyword-clustering/SKILL.md",
+        "name": "keyword-clustering",
+        "description": "Cluster and organize keywords into topical groups for SEO. Use when the user asks to \"cluster keywords\", \"group keywords\", \"organize keywords\", \"keyword mapping\", \"topic clusters\", \"keyword grouping\", \"build a content plan\", \"pillar pages\", \"topical authority\", \"semantic clusteri"
+      },
+      {
+        "path": "skills/llms-txt/SKILL.md",
+        "name": "llms-txt",
+        "description": "Generate and maintain llms.txt and llms-full.txt — the emerging standard telling LLM-powered crawlers what content matters most on your site. Use when the user asks \"llms.txt\", \"llms-full.txt\", \"LLM-friendly file\", \"tell AI crawlers about my site\", \"AI-readable manifest\", \"site s"
+      },
+      {
+        "path": "skills/optimize-page/SKILL.md",
+        "name": "optimize-page",
+        "description": "Comprehensive single-page optimization across all three layers — traditional SEO (title / meta / H1 / internal links), AEO (chunk quality, direct-answer leads, FAQ extraction), and GEO rewrites using the tactics published by the Princeton/IIT Delhi GEO study (citation integration"
+      },
+      {
+        "path": "skills/schema-markup/SKILL.md",
+        "name": "schema-markup",
+        "description": "Fast-path schema generator — produce, audit, and validate JSON-LD structured data for a single page or file in one turn. This is the default for any schema question. Use when the user asks to \"generate schema\", \"add JSON-LD\", \"structured data\", \"schema markup\", \"rich snippets\", \""
+      },
+      {
+        "path": "skills/seo-audit/SKILL.md",
+        "name": "seo-audit",
+        "description": "SEO audit. `full` (default) scores all 9 layers: crawlability, indexation, meta tags, headings, images, Core Web Vitals, JS rendering, mobile, security, structured data, internal linking and AEO/GEO readiness, with thresholds and fixes. `quick` gives only the pass/fail scorecard."
+      }
+    ]
   }
 ]
