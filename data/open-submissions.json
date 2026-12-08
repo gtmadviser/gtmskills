@@ -106,5 +106,23 @@
         "description": "Use SocialMediaScraper YouTube search, metadata and available transcripts to create a source-backed research brief for a specific question."
       }
     ]
+  },
+  {
+    "owner": "akii-technologies",
+    "repo": "revenue-scout-plugins",
+    "stars": 0,
+    "submittedAt": "2026-12-08T16:43:00.922Z",
+    "skills": [
+      {
+        "path": "openai/revenue-scout/skills/use-revenue-scout/SKILL.md",
+        "name": "use-revenue-scout",
+        "description": "Use Revenue Scout when the user asks to read their saved social media leads, inspect source evidence, review Finder searches, prepare replies, update their lead pipeline, work with individually approved outreach, or review and launch a prepared campaign."
+      },
+      {
+        "path": "plugins/revenue-scout/skills/use-revenue-scout/SKILL.md",
+        "name": "use-revenue-scout",
+        "description": "Use Revenue Scout when the user asks to read their saved social media leads, inspect source evidence, review Finder searches, prepare replies, update their lead pipeline, work with individually approved outreach, or review and launch a prepared campaign."
+      }
+    ]
   }
 ]
