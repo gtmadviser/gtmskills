@@ -192,5 +192,58 @@
         "description": "SEO audit. `full` (default) scores all 9 layers: crawlability, indexation, meta tags, headings, images, Core Web Vitals, JS rendering, mobile, security, structured data, internal linking and AEO/GEO readiness, with thresholds and fixes. `quick` gives only the pass/fail scorecard."
       }
     ]
+  },
+  {
+    "owner": "ralihachev",
+    "repo": "grizzly-skills",
+    "stars": 1,
+    "submittedAt": "2026-12-14T21:47:43.950Z",
+    "skills": [
+      {
+        "path": "skills/ai-visibility-check/SKILL.md",
+        "name": "ai-visibility-check",
+        "description": "Checks if ChatGPT, Claude, Perplexity and search engines can read a website: AI bots in robots.txt, firewall blocks, JS-only pages, sitemap, schema, llms.txt. Use for AI visibility questions."
+      },
+      {
+        "path": "skills/content-repurposer/SKILL.md",
+        "name": "content-repurposer",
+        "description": "Turns one source (post, newsletter, transcript, notes) into a carousel, thread, newsletter section, Reel script and captions, using only the source. Use when repurposing content."
+      },
+      {
+        "path": "skills/just-start/SKILL.md",
+        "name": "just-start",
+        "description": "For a task you keep putting off: one concrete first step under 5 minutes, a 25-minute block with a clear stopping point, an if-then for what usually stops you, and a short check-in."
+      },
+      {
+        "path": "skills/meeting-notes-to-notion/SKILL.md",
+        "name": "meeting-notes-to-notion",
+        "description": "Turns a meeting transcript or rough notes into a summary, decisions, action items (owner, due date), open questions and a follow-up email. Can add actions to Notion."
+      },
+      {
+        "path": "skills/notion-template-builder/SKILL.md",
+        "name": "notion-template-builder",
+        "description": "Designs a Notion system (databases, relations, views, dashboard, sample rows) from a plain description and builds it via Notion MCP or a build sheet. Use when someone wants a Notion template."
+      },
+      {
+        "path": "skills/ops-inbox/SKILL.md",
+        "name": "ops-inbox",
+        "description": "Turns a customer request email or chat (transport booking, product order, service job) into a structured order, flags missing or risky details, and drafts the reply."
+      },
+      {
+        "path": "skills/tauko-flashcards/SKILL.md",
+        "name": "tauko-flashcards",
+        "description": "Builds a checked flashcard course on any topic and quizzes you with spaced repetition. Use to learn or memorize something, make flashcards, review due cards, or export to Anki."
+      },
+      {
+        "path": "skills/weekly-review/SKILL.md",
+        "name": "weekly-review",
+        "description": "Runs a 15-minute weekly review and plans your week: look back, pick only 3 priorities, block time for them, park the rest. Use when planning or resetting a week."
+      },
+      {
+        "path": "skills/write-like-me/SKILL.md",
+        "name": "write-like-me",
+        "description": "Builds a voice profile from 3-5 samples of your own writing, then rewrites drafts so they sound like you and flags common AI tells. Never adds facts."
+      }
+    ]
   }
 ]
