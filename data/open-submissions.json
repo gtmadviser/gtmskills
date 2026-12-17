@@ -245,5 +245,18 @@
         "description": "Builds a voice profile from 3-5 samples of your own writing, then rewrites drafts so they sound like you and flags common AI tells. Never adds facts."
       }
     ]
+  },
+  {
+    "owner": "cherry-nft",
+    "repo": "shuffle-social-calendar",
+    "stars": 0,
+    "submittedAt": "2026-12-17T21:02:46.516Z",
+    "skills": [
+      {
+        "path": "SKILL.md",
+        "name": "shuffle-social-calendar",
+        "description": "Find gaps in a business’s Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week. Read-only."
+      }
+    ]
   }
 ]
