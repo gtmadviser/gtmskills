@@ -258,5 +258,73 @@
         "description": "Find gaps in a business’s Shuffle posting calendar across connected social profiles. Use when an owner asks what is scheduled, which days are empty, or which channels need attention next week. Read-only."
       }
     ]
+  },
+  {
+    "owner": "Anonyfox",
+    "repo": "lfm",
+    "stars": 1,
+    "submittedAt": "2026-12-24T09:43:53.937Z",
+    "skills": [
+      {
+        "path": "SKILL.md",
+        "name": "lfm",
+        "description": "Makes landing pages, sales pages and small sites with lfm, a compiler that turns agent-written templates into fast, checked, static pages - from buyer research through design to pages with copy, imagery, motion and optional Stripe checkout. Use when asked to generate, create, bui"
+      },
+      {
+        "path": "lib/skills/files/book/SKILL.md",
+        "name": "lfm-book",
+        "description": "Plans, writes and ships a book as the deliverable of an lfm project, fiction or nonfiction alike - one concept with the change the book makes and what resists it, chapters written one at a time from the context packet lfm assembles, a ledger that keeps the facts straight, and the"
+      },
+      {
+        "path": "lib/skills/files/deck/SKILL.md",
+        "name": "lfm-deck",
+        "description": "Plans, writes and ships slide decks as the deliverable of an lfm project - training briefings a business must hold every year, workshops and courses a trainer runs, quiz games with their questions written, any deck a buyer presents from PowerPoint, Keynote or Google Slides and pa"
+      },
+      {
+        "path": "lib/skills/files/design/SKILL.md",
+        "name": "lfm-design",
+        "description": "Turns an lfm project's research into [[.ConceptFile]], the single brief implementation builds from - buyer, decision path, mechanism, design axes, the chosen direction, page spine, palette, type, form, imagery, motion and copy, every decision cited to research IDs. Use after rese"
+      },
+      {
+        "path": "lib/skills/files/document/SKILL.md",
+        "name": "lfm-document",
+        "description": "Plans, writes and ships a set of editable document templates as the deliverable of an lfm project - letters, invoices and quotes, meeting minutes, programs, recipe pages, binders, contracts, handbooks, application sets, any document a buyer fills in Word, Google Docs, Pages or Li"
+      },
+      {
+        "path": "lib/skills/files/implementation/SKILL.md",
+        "name": "lfm-implementation",
+        "description": "Builds or improves the lfm sales page from [[.ConceptFile]] - page.html, page.css and page.js, config, imagery, motion, copy, metadata, sharing and Stripe checkout - and iterates until lfm reports 0 errors and 0 warnings and every screen of the page holds up on phone and desktop."
+      },
+      {
+        "path": "lib/skills/files/migrate/SKILL.md",
+        "name": "lfm-migrate",
+        "description": "Moves a project made with Go lfm (lfm.json beside index.html.tmpl, partials, data files, output/) to this lfm in one pass - lfm migrate plans, translates and proves every page against its old output, the agent fixes the few Go spots the plan names, lfm migrate --write applies it "
+      },
+      {
+        "path": "lib/skills/files/paper/SKILL.md",
+        "name": "lfm-paper",
+        "description": "Plans, writes and ships a scientific paper or research whitepaper as the deliverable of an lfm project - deliverables/paper/concept.md with the thesis, kind, outline and evidence, every reference fetched from its registry with lfm paper cite and verified on each compile, charts d"
+      },
+      {
+        "path": "lib/skills/files/printable/SKILL.md",
+        "name": "lfm-printable",
+        "description": "Plans, builds and ships a printable as the deliverable of an lfm page - planners, trackers, binders of forms and checklists, party games, bingo, puzzle packs and worksheets written as one HTML template of fixed-size pages, laid out for every paper size and variant, checked page b"
+      },
+      {
+        "path": "lib/skills/files/research/SKILL.md",
+        "name": "lfm-research",
+        "description": "Collects verbatim posts, comments and reviews from real buyers and records how competing pages open and sell, keeping [[.Voices]] and [[.Competitors]] exact, and a site's shared research in [[.SiteVoices]]. Use before designing or rewriting a sales page or a product sold in shops"
+      },
+      {
+        "path": "lib/skills/files/site/SKILL.md",
+        "name": "lfm-site",
+        "description": "Grows an lfm page into a site of several pages - lfm-root.json, page folders and groups, config every page inherits, shared components in _shared, links checked against the page graph, listings from site.pages, and the research and concept the pages share. Use when a project need"
+      },
+      {
+        "path": "lib/skills/files/spreadsheet/SKILL.md",
+        "name": "lfm-spreadsheet",
+        "description": "Plans, builds and ships a spreadsheet template as the deliverable of an lfm project - budgets, bookkeeping, pricing calculators and trackers for one specific job, described in workbook.json and built as Excel files per language and currency, every formula computed by lfm and reco"
+      }
+    ]
   }
 ]
