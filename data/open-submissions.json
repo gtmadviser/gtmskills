@@ -326,5 +326,18 @@
         "description": "Plans, builds and ships a spreadsheet template as the deliverable of an lfm project - budgets, bookkeeping, pricing calculators and trackers for one specific job, described in workbook.json and built as Excel files per language and currency, every formula computed by lfm and reco"
       }
     ]
+  },
+  {
+    "owner": "ace-ai-org",
+    "repo": "drapub-skills",
+    "stars": 0,
+    "submittedAt": "2026-12-27T08:06:55.537Z",
+    "skills": [
+      {
+        "path": "skills/drapub/SKILL.md",
+        "name": "drapub",
+        "description": "Search and read the user's DraPub knowledge base, load skills from their DraPub workspace, and write in line with their DraPub IP positioning. Use when the user mentions DraPub, 知识库, 资料, 素材, IP 定位, 空间技能, or asks the agent to ground writing, research or answers in their DraPub mat"
+      }
+    ]
   }
 ]
