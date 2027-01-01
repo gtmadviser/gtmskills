@@ -339,5 +339,23 @@
         "description": "Search and read the user's DraPub knowledge base, load skills from their DraPub workspace, and write in line with their DraPub IP positioning. Use when the user mentions DraPub, 知识库, 资料, 素材, IP 定位, 空间技能, or asks the agent to ground writing, research or answers in their DraPub mat"
       }
     ]
+  },
+  {
+    "owner": "windycylind",
+    "repo": "samefont-ai-mcp",
+    "stars": 0,
+    "submittedAt": "2027-01-01T06:00:52.620Z",
+    "skills": [
+      {
+        "path": "skills/get-started/SKILL.md",
+        "name": "get-started",
+        "description": "Connect and verify the free zero-auth SameFont AI Remote MCP server (https://samefontai.com/mcp) for image text edit planning, credit estimation, and compliance checks."
+      },
+      {
+        "path": "skills/image-text-edit-planner/SKILL.md",
+        "name": "image-text-edit-planner",
+        "description": "Plan same-font image text edits, screenshot updates, photo date changes, text erasure, and zero-upload local text redaction using the SameFont AI Remote MCP (https://samefontai.com/mcp)."
+      }
+    ]
   }
 ]
